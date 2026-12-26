@@ -12,7 +12,7 @@
 <h1 align="center">Vexar-MCP</h1>
 
 <p align="center">
-  <strong>Static security, schema and token-cost analysis for Model Context Protocol servers — with a policy gate for CI.</strong><br>
+  <strong>Scan Model Context Protocol (MCP) servers for security risks, schema errors and token costs. Enforce policies in CI.</strong><br>
   Find the risky pattern, the untyped argument, and the context-window tax <em>before</em> you ship the tool.
 </p>
 
@@ -783,7 +783,9 @@ Full plans: [`docs/roadmap-90-days.md`](./docs/roadmap-90-days.md) · [`docs/roa
 
 ## 🤝 Contributing
 
-Contributions are welcome — every rule, loader and reporter is intentionally modular so a meaningful PR fits in one sitting.
+**Try a review without writing code.** Follow the [quick start](#quick-start) with the example files. Pick one finding. Can you tell which change would resolve it from the message alone?
+
+If the message is unclear, [check existing reports](https://github.com/RANJITHROSAN17/Vexar-MCP/issues) and share the rule ID, the sample filename and the wording you expected. Keep private server code and credentials out of public reports. For code changes, read the [contribution guide](CONTRIBUTING.md) before opening a PR.
 
 ### Development setup
 
@@ -796,7 +798,7 @@ python -m pip install -e ".[dev]"
 
 ### PR workflow
 
-1. **Find work.** Browse [`good first issue`](https://github.com/RANJITHROSAN17/Vexar-MCP/labels/good%20first%20issue) or [`help wanted`](https://github.com/RANJITHROSAN17/Vexar-MCP/labels/help%20wanted). Comment on the issue to claim it.
+1. **Find work.** Browse [`good first issue`](https://github.com/RANJITHROSAN17/Vexar-MCP/issues?q=is%3Aopen+is%3Aissue+no%3Aassignee+label%3A%22good+first+issue%22) or [`help wanted`](https://github.com/RANJITHROSAN17/Vexar-MCP/issues?q=is%3Aopen+is%3Aissue+label%3A%22help+wanted%22). Comment on the issue to claim it.
 2. **Branch.** `git checkout -b feat/mcp016-new-rule`
 3. **Implement**, with tests. Conventional Commits titles are enforced by the governance bot: `feat(rules): …`, `fix(ast): …`, `docs: …`.
 4. **Quantify impact.** Every PR must include a **`Quantifiable Impact`** section — before/after/improvement percentages for speed, memory or coverage. Qualitative claims alone are rejected.
